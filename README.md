@@ -90,3 +90,9 @@ Reglas: cada tarea se anota acá y también en `C:\IAGenerativa\HISTORIAL.md`, c
 - **Qué pedimos:** retomar la autenticación y subir `carta-de-presentacion` a GitHub.
 - **Qué hicimos:** se ejecutó `git push origin main` en `C:\IAGenerativa\carta-de-presentacion`; se subió `3c668b9..e1df542 main -> main` correctamente.
 - **Qué falta:** sigue pendiente el push del commit `38e4ea0` en `micurriculum`, si se desea.
+
+### 1 de diciembre de 2026 — Push de micurriculum a GitHub
+
+- **Qué pedimos:** subir el repositorio `micurriculum` a GitHub.
+- **Qué hicimos:** se commiteó el `README.md` actualizado (`adec063`) y se hizo `git push origin main`; se subió `7a5b079..adec063 main -> main`. `MiCurriculum.txt.txt` quedó fuera por decisión previa.
+- **Qué falta:** nada para ese push. Esta entrada queda como cambio local posterior al push.
