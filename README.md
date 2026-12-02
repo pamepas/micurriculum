@@ -96,3 +96,15 @@ Reglas: cada tarea se anota acá y también en `C:\IAGenerativa\HISTORIAL.md`, c
 - **Qué pedimos:** subir el repositorio `micurriculum` a GitHub.
 - **Qué hicimos:** se commiteó el `README.md` actualizado (`adec063`) y se hizo `git push origin main`; se subió `7a5b079..adec063 main -> main`. `MiCurriculum.txt.txt` quedó fuera por decisión previa.
 - **Qué falta:** nada para ese push. Esta entrada queda como cambio local posterior al push.
+
+### 1 de diciembre de 2026 — Página web publicada en Mi-primera-web
+
+- **Qué pedimos:** publicar la página web del estudio jurídico también en `https://github.com/pamepas/Mi-primera-web.git`.
+- **Qué hicimos:** se copió `index.html` a `C:\IAGenerativa\Mi-primera-web`, se creó el commit `927a7c4` y se hizo push `5fc3236..927a7c4 main -> main`.
+- **Qué falta:** nada.
+
+### 1 de diciembre de 2026 — Cambio de nombre a Estudio Jurídico JAAQ
+
+- **Qué pedimos:** cambiar el nombre del proyecto de página web a "Estudio Jurídico JAAQ".
+- **Qué hicimos:** se actualizó el nombre en `index.html` de `carta-de-presentacion` y `Mi-primera-web` (4 reemplazos cada uno) y se hizo push en ambos repos (`9313110` y `86fe934` respectivamente; en Mi-primera-web se hizo rebase sobre `4393c93`).
+- **Qué falta:** nada.
