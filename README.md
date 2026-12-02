@@ -42,3 +42,51 @@ Reglas: cada tarea se anota acá y también en `C:\IAGenerativa\HISTORIAL.md`, c
 - **Qué pedimos:** que todo lo que hagamos se guarde en un historial y también se registre en el README.
 - **Qué hicimos:** `HISTORIAL.md` ya se venía actualizando al cierre de cada tarea. Se agregó la regla en `AGENTS.md` (sección 1, árbol de carpetas y punto 1 de «Cómo trabajamos») y se creó esta sección «Registro de trabajo» en el README del repositorio, conservando el texto original.
 - **Qué falta:** nada. Este README quedó modificado en el clon (sin commit), a la espera de lo que decida la alumna.
+
+### 26 de noviembre de 2026 — Push a GitHub (pendiente)
+
+- **Qué pedimos:** subir todos los cambios al repositorio.
+- **Qué hicimos:** se configuró la identidad de Git (`Pamela Pasetto <pame.pas.31@gmail.com>`) y se creó el commit `38e4ea0` con este README. El archivo vacío `MiCurriculum.txt.txt` se dejó fuera por decisión de la alumna. El `git push origin main` no terminó: Git Credential Manager abrió Edge y el intento con código de dispositivo fue cancelado. No se guardaron credenciales.
+- **Qué falta:** se retoma en la próxima sesión. La alumna eligió poner **Chrome como navegador predeterminado**; después hay que volver al flujo OAuth en navegador, hacer el push y verificar que `38e4ea0` esté en `origin/main`.
+
+### 1 de diciembre de 2026 — Clon del repositorio carta-de-presentacion
+
+- **Qué pedimos:** clonar `https://github.com/pamepas/carta-de-presentacion.git` en la carpeta de trabajo.
+- **Qué hicimos:** se clonó con `git.exe` en `C:\IAGenerativa\carta-de-presentacion`. Se verificó remote `origin`, commit `3c668b9 Initial commit` y árbol de trabajo limpio. Contenido inicial: `README.md` y `.git`.
+- **Qué falta:** nada. Si se va a trabajar en ese repositorio, falta configurar identidad/autenticación de Git antes de hacer `push`.
+
+### 1 de diciembre de 2026 — Configuración de identidad Git
+
+- **Qué pedimos:** configurar Git con `pame.pas.31@gmail.com` y `pamepas31`.
+- **Qué hicimos:** se configuró globalmente `user.name = pamepas31` y `user.email = pame.pas.31@gmail.com` (verificado con `git config --global`).
+- **Qué falta:** sigue pendiente la autenticación con GitHub para poder hacer `push`.
+
+### 1 de diciembre de 2026 — Clon del repositorio Mi-primera-web
+
+- **Qué pedimos:** clonar `https://github.com/pamepas/Mi-primera-web.git` en la carpeta de trabajo.
+- **Qué hicimos:** se clonó en `C:\IAGenerativa\Mi-primera-web`. Se verificó remote `origin`, commit `5fc3236 Initial commit` y árbol de trabajo limpio. Contenido inicial: `README.md` y `.git`.
+- **Qué falta:** nada. Antes de hacer `push` falta la autenticación de Git con GitHub (identidad global ya configurada).
+
+### 1 de diciembre de 2026 — Preparación de autenticación GitHub por navegador
+
+- **Qué pedimos:** configurar la autenticación de Git para usar la sesión de GitHub abierta en el navegador.
+- **Qué hicimos:** se pasó `credential.gitHubAuthModes` a `browser` y se quitó `credential.guiPrompt`. Chrome está instalado, pero Windows no permitió cambiar el navegador predeterminado en silencio (sigue Edge); se abrió Configuración de apps predeterminadas.
+- **Qué falta:** poner Chrome como predeterminado, autorizar GitHub en Chrome y completar/verificar el `push` pendiente.
+
+### 1 de diciembre de 2026 — Página web carta de presentación (estudio jurídico)
+
+- **Qué pedimos:** crear una página web relacionada con GitHub para `carta-de-presentacion`, adaptada a un estudio jurídico en azul y dorado.
+- **Qué hicimos:** se creó `C:\IAGenerativa\carta-de-presentacion\index.html` con diseño azul/dorado, secciones típicas de estudio jurídico y placeholders para completar datos reales. Se abrió en el navegador; el archivo está sin seguimiento en git.
+- **Qué falta:** completar datos reales, luego `git add`/`commit` y `push` (autenticación GitHub pendiente).
+
+### 1 de diciembre de 2026 — Commit local de la página web del estudio jurídico
+
+- **Qué pedimos:** guardar en git la página web creada en `carta-de-presentacion`.
+- **Qué hicimos:** se hizo `git add index.html` y commit `e1df542` ("Agregar página web del estudio jurídico") en `C:\IAGenerativa\carta-de-presentacion`.
+- **Qué falta:** `git push origin main` (autenticación GitHub pendiente).
+
+### 1 de diciembre de 2026 — Push de carta-de-presentacion a GitHub
+
+- **Qué pedimos:** retomar la autenticación y subir `carta-de-presentacion` a GitHub.
+- **Qué hicimos:** se ejecutó `git push origin main` en `C:\IAGenerativa\carta-de-presentacion`; se subió `3c668b9..e1df542 main -> main` correctamente.
+- **Qué falta:** sigue pendiente el push del commit `38e4ea0` en `micurriculum`, si se desea.
